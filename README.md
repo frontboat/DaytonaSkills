@@ -1,5 +1,7 @@
 # Loading Claude Skills in Daytona
 
+*Based off of [this guide](https://www.daytona.io/docs/en/guides/claude/claude-code-run-tasks-stream-logs-sandbox/)* by Daytona
+
 To install dependencies:
 
 ```bash
