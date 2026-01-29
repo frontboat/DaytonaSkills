@@ -1,0 +1,15 @@
+{
+  "name": "claude-code-daydreams-daytonaio",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@daytonaio/sdk": "^0.136.0"
+  }
+}
